@@ -140,30 +140,33 @@
         <header>
             <h1>Характерные портреты питомцев и авторская анималистика</h1>
             <p class="subtitle">Живые портреты собак и кошек с характером по фото, персонажи для брендов, упаковки, открыток и авторского мерча.</p>
-            <a href="https://t.me" target="_blank" class="btn-primary">Заказать портрет в Telegram</a>
+            <a href="https://t.me" target="_blank" class="btn-primary">Заказать портрет в Telegram</Alionaluk>
         </header>
 
         <section class="gallery" id="pets-gallery">
-            <img src="Animal1.png" alt="Портрет питомца 1">
-            <img src="Animal2.png" alt="Портрет питомца 2">
-            <img src="Animal3.png" alt="Портрет питомца 3">
-            <img src="Animal4.png" alt="Портрет питомца 4">
-            <img src="Animal5.png" alt="Портрет питомца 5">
-            <img src="Animal6.png" alt="Портрет питомца 6">
-            <img src="Animal7.png" alt="Портрет питомца 7">
-            <img src="Animal8.png" alt="Портрет питомца 8">
-            <img src="Animal9.png" alt="Портрет питомца 9" class="extra-pets hidden">
-            <img src="Animal10.png" alt="Портрет питомца 10" class="extra-pets hidden">
-            <img src="Animal11.png" alt="Портрет питомца 11" class="extra-pets hidden">
+            <img src="Animal17.jpg" alt="Чёрно-белый ориентальный кот">
+            <img src="Animal2.png" alt="Портрет собаки">
+            <img src="Animal18.jpg" alt="Рыжий кот в колпаке Санты">
+            <img src="Animal5.png" alt="Портрет питомца">
+            <img src="Animal14.png" alt="Портрет собаки">
+            <img src="Animal6.png" alt="Белый кот">
+            <img src="Animal10.png" alt="Портрет собаки">
+            <img src="Animal4.png" alt="Портрет собаки">
+
+            <img src="Animal1.png" alt="Лягушонок" class="extra-pets hidden">
+            <img src="Animal3.png" alt="Портрет питомца 3" class="extra-pets hidden">
+            <img src="Animal7.png" alt="Лошадь" class="extra-pets hidden">
+            <img src="Animal8.png" alt="Портрет питомца 8" class="extra-pets hidden">
+            <img src="Animal9.png" alt="Собака" class="extra-pets hidden">
+            <img src="Animal11.png" alt="Лошадь" class="extra-pets hidden">
             <img src="Animal12.png" alt="Портрет питомца 12" class="extra-pets hidden">
             <img src="Animal13.png" alt="Портрет питомца 13" class="extra-pets hidden">
-            <img src="Animal14.png" alt="Портрет питомца 14" class="extra-pets hidden">
             <img src="Animal15.png" alt="Портрет питомца 15" class="extra-pets hidden">
             <img src="Animal16.png" alt="Портрет питомца 16" class="extra-pets hidden">
         </section>
 
         <div class="show-more-wrap">
-            <button class="btn-outline" id="btn-pets" onclick="togglePets()">Показать ещё (8)</button>
+            <button class="btn-outline" id="btn-pets" onclick="togglePets()">Показать ещё (10)</button>
         </div>
 
         <section class="services">
@@ -185,13 +188,13 @@
             <h2>Хотите заказать портрет или иллюстрацию?</h2>
             <p>Пришлите фото питомца или опишите задачу — отвечу по срокам и стоимости.</p>
             <a href="https://t.me" target="_blank" class="btn-primary">Написать в Telegram</a>
-            <div class="email-line">Или напишите на почту: <a href="mailto:alenalukovskaya@gmail.com">alenalukovskaya@gmail.com</a></div>
+            <div class="email-line">Или напишите на почту: <a href="mailto:твой_email@gmail.com">твой_email@gmail.com</a></div>
         </section>
 
         <footer>
             <div>&copy; 2026 Алёна Луковская (Kitsune).</div>
             <div class="social-links">
-                <a href="mailto:твой_email@gmail.com">Email</a>
+                <a href="mailto:alenalukovskaya@gmail.com">Email</a>
                 <a href="https://t.me" target="_blank">Telegram</a>
                 <a href="https://threads.net" target="_blank">Threads</a>
                 <a href="https://pin.it" target="_blank">Pinterest</a>
@@ -199,6 +202,17 @@
             </div>
         </footer>
     </div>
+
+    <script>
+        function togglePets() {
+            const items = document.querySelectorAll('.extra-pets');
+            const btn = document.getElementById('btn-pets');
+            items.forEach(el => el.classList.toggle('hidden'));
+            btn.textContent = items[0].classList.contains('hidden') ? 'Показать ещё (10)' : 'Свернуть';
+        }
+    </script>
+</body>
+</html>
 
     <script>
         function togglePets() {
