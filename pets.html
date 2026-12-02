@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Алёна Луковская — Характерные портреты питомцев и анималистика</title>
+    <style>
+        * { box-sizing: border-box; margin: 0; padding: 0; }
+        body {
+            background-color: #121214;
+            color: #e4e4e7;
+            font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+            line-height: 1.6;
+        }
+        .container { max-width: 1100px; margin: 0 auto; padding: 0 20px; }
+        
+        /* Переключатель разделов */
+        .top-nav {
+            display: flex;
+            justify-content: center;
+            gap: 12px;
+            padding: 24px 0 10px;
+        }
+        .nav-tab {
+            padding: 8px 18px;
+            border-radius: 20px;
+            text-decoration: none;
+            font-size: 0.9rem;
+            font-weight: 500;
+            transition: 0.2s;
+            border: 1px solid #2e2e34;
+            color: #a1a1aa;
+        }
+        .nav-tab:hover { border-color: #ff6b35; color: #fff; }
+        .nav-tab.active {
+            background-color: #ff6b35;
+            border-color: #ff6b35;
+            color: #121214;
+            font-weight: 600;
+        }
+
+        /* Шапка */
+        header { text-align: center; padding: 40px 0 50px; }
+        h1 { font-size: 2.3rem; font-weight: 700; margin-bottom: 14px; color: #ffffff; }
+        .subtitle { color: #a1a1aa; font-size: 1.1rem; max-width: 650px; margin: 0 auto 28px; }
+        .btn-primary {
+            display: inline-block;
+            background-color: #ff6b35;
+            color: #121214;
+            padding: 13px 28px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: 600;
+            transition: 0.2s;
+        }
+        .btn-primary:hover { background-color: #ff8254; }
+
+        /* Галерея */
+        .gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+            gap: 18px;
+            margin-bottom: 30px;
+        }
+        .gallery img {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            object-fit: cover;
+            border-radius: 10px;
+            background-color: #1e1e22;
+            border: 1px solid #27272a;
+            transition: transform 0.25s;
+        }
+        .gallery img:hover { transform: scale(1.02); }
+        .hidden { display: none; }
+        .show-more-wrap { text-align: center; margin-bottom: 60px; }
+        .btn-outline {
+            background: transparent;
+            color: #e4e4e7;
+            border: 1px solid #3f3f46;
+            padding: 10px 24px;
+            border-radius: 8px;
+            cursor: pointer;
+            font-size: 0.95rem;
+        }
+        .btn-outline:hover { border-color: #ff6b35; color: #ff6b35; }
+
+        /* Услуги */
+        .services {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 20px;
+            margin-bottom: 60px;
+        }
+        .card {
+            background: #18181b;
+            border: 1px solid #27272a;
+            padding: 24px;
+            border-radius: 12px;
+        }
+        .card h3 { color: #ffffff; margin-bottom: 10px; font-size: 1.15rem; }
+        .card p { color: #a1a1aa; font-size: 0.95rem; }
+
+        /* Контакты и подвал */
+        .contact-box {
+            text-align: center;
+            background: #18181b;
+            border: 1px solid #27272a;
+            padding: 40px 20px;
+            border-radius: 14px;
+            margin-bottom: 40px;
+        }
+        .contact-box h2 { margin-bottom: 12px; color: #fff; }
+        .contact-box p { color: #a1a1aa; margin-bottom: 22px; }
+        .email-line { margin-top: 16px; color: #a1a1aa; font-size: 0.95rem; }
+        .email-line a { color: #ff6b35; text-decoration: none; }
+
+        footer {
+            border-top: 1px solid #27272a;
+            padding: 25px 0 40px;
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 15px;
+            color: #71717a;
+            font-size: 0.9rem;
+        }
+        .social-links { display: flex; flex-wrap: wrap; gap: 18px; }
+        .social-links a { color: #a1a1aa; text-decoration: none; }
+        .social-links a:hover { color: #ff6b35; }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <nav class="top-nav">
+            <a href="index.html" class="nav-tab">Нуар и графика</a>
+            <a href="pets.html" class="nav-tab active">Портреты питомцев</a>
+        </nav>
+
+        <header>
+            <h1>Характерные портреты питомцев и авторская анималистика</h1>
+            <p class="subtitle">Живые портреты собак и кошек с характером по фото, персонажи для брендов, упаковки, открыток и авторского мерча.</p>
+            <a href="https://t.me" target="_blank" class="btn-primary">Заказать портрет в Telegram</a>
+        </header>
+
+        <section class="gallery" id="pets-gallery">
+            <img src="Animal1.png" alt="Портрет питомца 1">
+            <img src="Animal2.png" alt="Портрет питомца 2">
+            <img src="Animal3.png" alt="Портрет питомца 3">
+            <img src="Animal4.png" alt="Портрет питомца 4">
+            <img src="Animal5.png" alt="Портрет питомца 5">
+            <img src="Animal6.png" alt="Портрет питомца 6">
+            <img src="Animal7.png" alt="Портрет питомца 7">
+            <img src="Animal8.png" alt="Портрет питомца 8">
+            <img src="Animal9.png" alt="Портрет питомца 9" class="extra-pets hidden">
+            <img src="Animal10.png" alt="Портрет питомца 10" class="extra-pets hidden">
+            <img src="Animal11.png" alt="Портрет питомца 11" class="extra-pets hidden">
+            <img src="Animal12.png" alt="Портрет питомца 12" class="extra-pets hidden">
+            <img src="Animal13.png" alt="Портрет питомца 13" class="extra-pets hidden">
+            <img src="Animal14.png" alt="Портрет питомца 14" class="extra-pets hidden">
+            <img src="Animal15.png" alt="Портрет питомца 15" class="extra-pets hidden">
+            <img src="Animal16.png" alt="Портрет питомца 16" class="extra-pets hidden">
+        </section>
+
+        <div class="show-more-wrap">
+            <button class="btn-outline" id="btn-pets" onclick="togglePets()">Показать ещё (8)</button>
+        </div>
+
+        <section class="services">
+            <div class="card">
+                <h3>Портрет питомца по фото</h3>
+                <p>Выразительный цифровой портрет вашей собаки или кота с передачей мимики, взгляда и живой фактуры.</p>
+            </div>
+            <div class="card">
+                <h3>Персонажи для брендов и упаковки</h3>
+                <p>Харизматичные животные для этикеток, зоотоваров, фермерских продуктов, книг и фирменного стиля.</p>
+            </div>
+            <div class="card">
+                <h3>Стикеры, открытки и мерч</h3>
+                <p>Подготовка файлов в высоком разрешении и на прозрачном фоне для печати на кружках, одежде и наклейках.</p>
+            </div>
+        </section>
+
+        <section class="contact-box">
+            <h2>Хотите заказать портрет или иллюстрацию?</h2>
+            <p>Пришлите фото питомца или опишите задачу — отвечу по срокам и стоимости.</p>
+            <a href="https://t.me" target="_blank" class="btn-primary">Написать в Telegram</a>
+            <div class="email-line">Или напишите на почту: <a href="mailto:alenalukovskaya@gmail.com">alenalukovskaya@gmail.com</a></div>
+        </section>
+
+        <footer>
+            <div>&copy; 2026 Алёна Луковская (Kitsune).</div>
+            <div class="social-links">
+                <a href="mailto:твой_email@gmail.com">Email</a>
+                <a href="https://t.me" target="_blank">Telegram</a>
+                <a href="https://threads.net" target="_blank">Threads</a>
+                <a href="https://pin.it" target="_blank">Pinterest</a>
+                <a href="https://instagram.com" target="_blank">Instagram</a>
+            </div>
+        </footer>
+    </div>
+
+    <script>
+        function togglePets() {
+            const items = document.querySelectorAll('.extra-pets');
+            const btn = document.getElementById('btn-pets');
+            items.forEach(el => el.classList.toggle('hidden'));
+            btn.textContent = items[0].classList.contains('hidden') ? 'Показать ещё (8)' : 'Свернуть';
+        }
+    </script>
+</body>
+</html>
